@@ -6,3 +6,4 @@ export const starterMessage = {
     "Hi! I'm your Socratic study buddy. What topic would you like to explore today? I'll help you think through it by asking questions rather than just giving answers. Ready?",
 };
 // fix later
+// trying
